@@ -1,5 +1,5 @@
 ## Book.json
-You may create a file named `book.json` in your mod's `assets/[mod name]/coleus` folder.
+Your web book can be configured with a file named `book.json` in your mod's `assets/[mod name]/coleus` folder.
 
 The following options may be set:
 - `css`: A list of identifiers pointing to css files to be included in each page.
