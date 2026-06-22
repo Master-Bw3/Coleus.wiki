@@ -27,4 +27,4 @@ The following options may be set:
 ```
 
 ## Custom Templates
-By default, Coleus will expand your templates to an image of the rendered owo-ui component. If you would instead like to expand the template to custom html, you may register a template expander to the `HtmlTemplateRegistry`.
+By default, Coleus will expand your templates to an image of the rendered owo-ui component. If you would instead like to expand the template to custom html, register a template expander to the `HtmlTemplateRegistry`.
